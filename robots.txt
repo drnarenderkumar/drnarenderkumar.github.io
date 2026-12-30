@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drnarenderkumar.github.io/sitemap.xml
