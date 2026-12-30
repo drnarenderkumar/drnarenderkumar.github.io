@@ -1,24 +1,30 @@
-# Dr. Narender Kumar — personal academic website
+# Dr Narender Kumar — multi-page academic and clinical portfolio
 
-Static, responsive GitHub Pages website. No build step or package manager is required.
+This is a static, multi-page website for GitHub Pages. Each navigation item opens a separate HTML page; content is not presented as one long scrolling page.
 
-## Deploy
-1. Create/use the repository `DrNarenderKumar.github.io` under the matching GitHub account.
-2. Copy the **contents** of this folder into the repository root (so `index.html` is at the root).
+## Publish on GitHub Pages
+1. Extract this ZIP.
+2. Copy the contents of this folder into the root of `DrNarenderKumar.github.io`.
 3. Commit and push to the `main` branch.
-4. In GitHub → Settings → Pages, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-5. Visit `https://drnarenderkumar.github.io/` after the Pages deployment completes.
+4. In repository Settings → Pages, select **Deploy from a branch**, branch `main`, folder `/ (root)`.
+5. Visit https://drnarenderkumar.github.io/ after deployment.
 
-## Edit content
-- `data/experience.json`: career appointments
-- `data/publications.json`: CV-listed peer-reviewed publications
-- `data/awards.json`: selected awards and fellowships
-- `index.html`: profile, education, research, memberships and contact details
-- `assets/css/style.css`: visual design
+## Main pages
+- `index.html` — home
+- `about.html` — biography
+- `experience.html` — clinical and research appointments
+- `education.html` — qualifications
+- `research.html` — doctoral research and interests
+- `publications.html` — peer-reviewed articles
+- `awards.html` — awards, scholarships, fellowships and travel grants
+- `conferences.html` — conferences attended
+- `presentations.html` — presentations and conference abstracts
+- `global-footprint.html` — schematic global footprint based on CV-listed activity
+- `academic.html` — memberships, teaching, audits, procedures and CPD
+- `contact.html` — professional contact
 
-## Before publishing
-- Confirm the current appointment and all dates are still accurate.
-- Review the CV-derived publication text for bibliographic corrections and add verified DOI links if desired.
-- The home address and phone number from the CV have intentionally not been included.
-- Bibliometric figures are labelled as CV-reported, not live values.
-- The email address is public-facing in this version; replace it if you prefer a dedicated professional address.
+## Image
+The profile image is stored at `assets/images/profile/profile-main.png`. It is displayed using a fixed square container, circular clipping, `object-fit: cover` and a tuned top-centered crop.
+
+## Content notes
+CV-derived details have been used. Please verify dates and bibliographic records before publication. The map is schematic and represents countries associated with CV-listed education, work, awards and conferences; it is not a precise travel map. Country flags denote the event or institutional location where the CV provides one. Home address and personal mobile number are intentionally omitted.
