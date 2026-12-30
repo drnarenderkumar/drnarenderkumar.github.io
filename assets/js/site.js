@@ -52,3 +52,5 @@ if("IntersectionObserver" in window){
  }),{rootMargin:"-25% 0px -65% 0px"});
  sections.forEach(section=>observer.observe(section));
 }
+
+document.querySelector("#year").textContent = new Date().getFullYear();
