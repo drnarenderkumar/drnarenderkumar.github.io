@@ -16,8 +16,8 @@ This is a responsive, scrolling academic and clinical portfolio for GitHub Pages
 - `assets/images/profile/profile-main.png` — profile image
 
 ## Content
-The site includes career history, education, research, 24 peer-reviewed publications, awards and scholarships, travel grants, conferences, presentations and abstracts, a schematic global footprint, memberships, teaching, clinical audits, procedures and CPD.
+The site includes career history, education, research, 24 peer-reviewed publications, awards and scholarships, travel grants, conferences, presentations and abstracts, a CV-derived international location-tag section without connecting lines, memberships, teaching, clinical audits, procedures and CPD.
 
-The map is a schematic illustration of locations represented in the CV, not a precise travel map. Country flags identify the country associated with an award or event. Bibliometric figures are reported in the CV and are not independently updated. Please verify bibliographic details and dates before publication.
+The international location tags list the 14 countries explicitly named in the CV's education, employment, awards, scholarships, travel grants, conferences, presentations and training sections. They are not a travel route or a claim of residence in each country. Bibliometric figures are reported in the CV and are not independently updated. Please verify bibliographic details and dates before publication.
 
 Personal residential address and mobile number are intentionally not published.
