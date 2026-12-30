@@ -85,3 +85,63 @@ nav a{font-size:12px}
   .org-list-item{gap:10px;min-height:46px}
   .org-list-item img{width:36px;height:36px;flex-basis:36px}
 }
+
+
+/* Accessibility/readability pass: larger typography throughout */
+html { font-size: 16px; }
+body { font-size: 17px; line-height: 1.8; }
+p, li { font-size: 1rem; }
+nav a { font-size: 13px; }
+.brand { font-size: 17px; }
+.brand small { font-size: 11px; }
+.eyebrow { font-size: 12px; letter-spacing: 1.6px; }
+.credentials { font-size: 17px; }
+.lead { font-size: 20px; line-height: 1.75; }
+.button { font-size: 14px; }
+.credential-row { font-size: 12px; line-height: 1.7; }
+.portrait-tag strong { font-size: 13px; }
+.portrait-tag small { font-size: 12px; }
+.portrait-caption { font-size: 12px; }
+.hero-foot .wrap { font-size: 12px; line-height: 1.6; }
+.intro-aside { font-size: 18px; }
+.prose { font-size: 17px; line-height: 1.85; }
+.text-link { font-size: 14px; }
+.stats span { font-size: 13px; }
+.stats-note { font-size: 12px; }
+.section-heading > p { font-size: 15px; line-height: 1.7; }
+.timeline-date { font-size: 13px; }
+.timeline-item h3 { font-size: 18px; }
+.timeline-item p { font-size: 15px; line-height: 1.7; }
+.edu-year, .edu-country { font-size: 12px; }
+.edu-sub { font-size: 14px !important; }
+.edu-card p { font-size: 15px; line-height: 1.65; }
+.registration-strip { font-size: 14px; line-height: 1.65; }
+.research-no { font-size: 12px; }
+.research-grid h3 { font-size: 18px; }
+.research-grid p { font-size: 14px; line-height: 1.7; }
+.thesis span { font-size: 11px; }
+.thesis p { font-size: 19px; }
+.thesis-mark small { font-size: 11px; }
+.publication-tools { font-size: 13px; }
+.search-box input { font-size: 14px; }
+.publication p { font-size: 15px; line-height: 1.7; }
+.small-note { font-size: 13px; line-height: 1.65; }
+.filter-label { font-size: 12px; }
+.filter-tabs button { font-size: 13px; }
+.award-card .year { font-size: 12px; }
+.award-card h3 { font-size: 15px; line-height: 1.55; }
+.award-card p { font-size: 13px; line-height: 1.6; }
+.award-type { font-size: 11px; }
+.conference-card strong { font-size: 14px; line-height: 1.55; }
+.conference-card small { font-size: 13px; line-height: 1.55; }
+.conference-card .year { font-size: 12px; }
+.presentation { font-size: 15px; line-height: 1.7; }
+footer, footer p, footer a, footer small { font-size: 14px; }
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .lead { font-size: 18px; }
+  .section { padding: 70px 0; }
+  .hero-foot .wrap { font-size: 11px; }
+  .timeline-item p, .edu-card p, .research-grid p,
+  .publication p, .award-card p, .conference-card small { font-size: 14px; }
+}
